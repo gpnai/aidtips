@@ -1,23 +1,911 @@
+
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <title>Home</title>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width" />
-    <!--
-      Need a visual blank slate?
-      Remove all code in `styles.css`!
-    -->
-    <link rel="stylesheet" href="styles.css" />
-    <script type="module" src="script.js"></script>
-  </head>
-  <body>
-    <nav>
-      <a href="/" aria-current="page">Home</a>
-      <a href="/page2.html">Other page</a>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="google-site-verification" content="4gwhawLYRVvx7eXaZ-FAymuvUw9jK_cRb-GuMqQ-IGg" />
+  <title>2027 냉동탑차 보험료 산정 구조·특약 할인·적재물보험·실전 시뮬레이션 총정리</title>
+  <meta name="description" content="2027년도 적용 기준 냉동탑차 보험료의 자가용·영업용 요율 구조, 냉동기 가액 합산, 할인·할증 등급, 특약 할인율 범위, 자기부담금 손익분기점 및 실전 시뮬레이션 3건을 정리한 실무 가이드입니다." />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:title" content="2027 냉동탑차 보험료 산정 구조·특약 할인·실전 시뮬레이션 총정리" />
+  <meta property="og:description" content="자가용·영업용 냉동탑차 보험료 차이, 냉동기 부속품 가액 반영, 적재물배상책임보험 의무 기준, 2027년 할인할증등급 및 실전 시뮬레이션 비교 안내" />
+  <meta property="article:published_time" content="2026-12-21" />
+  <meta property="article:modified_time" content="2026-12-21" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "name": "2027 냉동탑차 보험료 산정 구조·특약 할인·실전 시뮬레이션 총정리",
+        "description": "냉동탑차 보험료 산정 원리, 자가용과 영업용 구분, 특약 할인율, 자기부담금 및 물적사고 할증 기준을 정리한 정보성 웹문서",
+        "inLanguage": "ko",
+        "datePublished": "2026-12-21",
+        "dateModified": "2026-12-21"
+      },
+      {
+        "@type": "Article",
+        "headline": "2027 냉동탑차 보험료 산정 구조·특약 할인·적재물보험·실전 시뮬레이션 총정리",
+        "description": "2027년도 적용 자동차보험 제도 및 공시 요율 기준을 반영한 냉동탑차 보험료 완벽 가이드",
+        "inLanguage": "ko",
+        "datePublished": "2026-12-21",
+        "dateModified": "2026-12-21",
+        "author": {
+          "@type": "Organization",
+          "name": "자동차·특장차 보험제도 리서치 편집부"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "자동차·특장차 보험제도 리서치 편집부"
+        },
+        "about": [
+          { "@type": "Thing", "name": "냉동탑차 보험료" },
+          { "@type": "Thing", "name": "자동차보험 할인할증등급" },
+          { "@type": "Thing", "name": "적재물배상책임보험" },
+          { "@type": "Thing", "name": "자기차량손해 자기부담금" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "1톤 냉동탑차 자가용(흰색 번호판)으로 배달이나 지입 일을 하면 보험 보상이 되나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "보상되지 않는 경우가 많습니다. 흰색 번호판 자가용(업무용) 자동차보험은 요금이나 대가를 받고 타인의 화물을 반복적으로 운송하는 유상운송 중 사고를 보통약관에서 면책으로 규정하므로, 유상운송 시 대인배상Ⅰ(책임보험 한도)을 제외한 대인배상Ⅱ·대물배상·자기차량손해 보상이 거절될 수 있습니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "냉동탑차 자차 보험 가입 시 냉동기랑 단열탑 가격도 따로 넣어야 하나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "네, 부속기계장치 또는 추가 장착 부속품 가액으로 별도 반영해야 합니다. 기본 차대(캡샤시) 가액만 기준으로 자기차량손해에 가입하면 사고로 냉동기나 단열 패널이 파손되었을 때 특장 장치 가액이 보험가액에서 빠져 수리비 보상이 부족해질 수 있으므로 출고 시 제작사 특장 사양 또는 세금계산서 기준으로 가액 합산 여부를 확인해야 합니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "1톤 냉동탑차도 적재물배상책임보험을 꼭 가입해야 하나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "법정 의무 가입 대상은 아니지만 영업용이라면 선택 가입을 권장합니다. 화물자동차 운수사업법 제35조에 따른 적재물배상책임보험 의무 대상은 최대적재량 5톤 이상 또는 차량 총중량 10톤 이상인 영업용 화물차이며, 1톤 냉동탑차라도 냉동식품 등 고가 수탁 화물의 온도 이탈 손해에 대비하려면 적재물보험과 냉동·냉장장치 담보 특약을 별도로 준비해야 합니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "냉동탑차는 일반 승용차처럼 마일리지나 안전운전 특약 할인을 똑같이 받나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "할인율 폭이 승용차보다 작거나 영업용에서는 가입이 제한됩니다. 개인 소유의 1톤 이하(4종 화물) 업무용 냉동탑차는 마일리지·티맵 안전운전·첨단안전장치 특약을 적용받을 수 있지만 주행거리 1만km 이하 구간 할인율이 승용차 대비 절반 이하인 경우가 많고, 노란 번호판 영업용 차량은 대다수 생활습관·마일리지 특약 대상에서 제외됩니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "부모님과 공동명의(99대 1)로 냉동탑차를 등록하면 보험료가 무조건 싸지나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "지분율만으로는 보험료가 낮아지지 않으며 기명피보험자 지정 방식이 핵심입니다. 보험계약상 기명피보험자를 경력이 풍부하고 무사고 등급이 높은 부모님으로 지정하고 실제 운전자를 포함하는 한정 특약을 설정해야 당장 보험료가 내려가며, 향후 본인 명의 독립 시 할인을 받으려면 반드시 보험사에 종피보험자 가입경력 인정 등록을 별도로 마쳐야 합니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "냉동탑차 자차 수리비가 100만 원 나왔는데 보험 처리하는 게 이득인가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "단독 사고이고 향후 3년 무사고 할인 유지 효과가 크다면 자비 수리가 유리할 수 있습니다. 물적사고 할증기준금액 200만 원·자기부담금 20% 기준으로 100만 원 수리 시 20만 원은 본인이 부담해 실제 수령 보험금은 80만 원이지만, 사고 건수 기록으로 인해 이후 3년간 무사고 할인 유예와 등급 정체가 발생해 총 3년 납입 보험료 상승분이 80만 원을 넘을 수 있기 때문입니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "운전자 범위를 오늘 변경해서 결제하면 당장 오늘 오후부터 다른 사람이 운전해도 되나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "원칙적으로 불가능하며 보장 공백이 발생합니다. 운전자 범위·연령 한정 변경이나 일반 단기운전자 확대 특약은 보험료 결제 당일 24시(다음 날 00시)부터 효력이 시작되므로, 당일 즉시 교대 운전이 필요하다면 실시간 효력 발생이 약관에 명시된 실시간 임시운전자 특약이나 운전자 본인 명의 원데이자동차보험 가능 여부를 먼저 확인해야 합니다."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #f7f9fc;
+      --surface: #ffffff;
+      --text: #1b2430;
+      --muted: #526071;
+      --border: #dce3ec;
+      --accent: #0f4c81;
+      --accent-soft: #edf4fb;
+      --warn-bg: #fff8eb;
+      --warn-border: #e5b869;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Malgun Gothic", sans-serif;
+      line-height: 1.72;
+      color: var(--text);
+      background: var(--bg);
+      word-break: keep-all;
+    }
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 24px 16px 48px;
+    }
+    header.page-header, main, footer.page-footer {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px 24px;
+      margin-bottom: 20px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 4px 10px;
+      border-radius: 6px;
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: 1.85rem;
+      line-height: 1.35;
+      color: #0e1726;
+    }
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 20px;
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 18px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    .summary-box {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 16px 18px;
+      border-radius: 6px;
+    }
+    .summary-box strong {
+      display: block;
+      margin-bottom: 6px;
+      color: var(--accent);
+      font-size: 0.95rem;
+    }
+    .summary-box p { margin: 0; font-size: 0.98rem; }
+
+    nav.toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 24px;
+      margin-bottom: 20px;
+    }
+    nav.toc h2 {
+      margin: 0 0 10px;
+      font-size: 1.05rem;
+      border: none;
+      padding: 0;
+    }
+    nav.toc ol {
+      margin: 0;
+      padding-left: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 6px 20px;
+      font-size: 0.94rem;
+    }
+    nav.toc a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    nav.toc a:hover { text-decoration: underline; }
+
+    article section {
+      padding-top: 8px;
+      margin-bottom: 34px;
+    }
+    article section:last-child { margin-bottom: 0; }
+
+    h2 {
+      font-size: 1.38rem;
+      line-height: 1.4;
+      color: #0e1726;
+      margin: 0 0 12px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--accent);
+    }
+    h3 {
+      font-size: 1.12rem;
+      line-height: 1.45;
+      color: #162b44;
+      margin: 22px 0 8px;
+    }
+    p { margin: 0 0 12px; }
+    ul, ol { margin: 0 0 14px; padding-left: 20px; }
+    li { margin-bottom: 6px; }
+
+    .direct-answer {
+      font-weight: 500;
+      color: #132030;
+      background: #f8fafd;
+      border: 1px solid #e3eaf3;
+      padding: 12px 14px;
+      border-radius: 8px;
+      margin-bottom: 14px;
+    }
+
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      margin: 14px 0 18px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 600px;
+      font-size: 0.93rem;
+      background: var(--surface);
+    }
+    th, td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      border-right: 1px solid var(--border);
+      text-align: left;
+      vertical-align: top;
+    }
+    th:last-child, td:last-child { border-right: none; }
+    tr:last-child td { border-bottom: none; }
+    thead th {
+      background: #f0f4f9;
+      font-weight: 700;
+      color: #152232;
+      white-space: nowrap;
+    }
+
+    dl.spec-list {
+      margin: 12px 0 16px;
+      padding: 14px 16px;
+      background: #fafbfd;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      display: grid;
+      grid-template-columns: minmax(140px, 220px) 1fr;
+      gap: 8px 16px;
+      font-size: 0.94rem;
+    }
+    dl.spec-list dt {
+      font-weight: 700;
+      color: #1d2d3e;
+    }
+    dl.spec-list dd { margin: 0; color: var(--text); }
+
+    .sim-card {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px 18px 10px;
+      margin: 18px 0;
+      background: #fcfdff;
+    }
+    .sim-card h3 { margin-top: 0; color: var(--accent); }
+
+    .callout {
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      border-radius: 8px;
+      padding: 12px 14px;
+      font-size: 0.93rem;
+      margin: 12px 0 16px;
+    }
+    .verify-tag {
+      display: inline-block;
+      background: #eef2f6;
+      color: #334155;
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 1px 6px;
+      border-radius: 4px;
+      border: 1px solid #cbd5e1;
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--border);
+      padding: 12px 0;
+    }
+    .faq-item:last-child { border-bottom: none; }
+    .faq-item h3 { margin: 0 0 8px; color: #0f3d68; }
+    .faq-item p { margin: 0; }
+
+    footer.page-footer {
+      font-size: 0.88rem;
+      color: var(--muted);
+      background: #f9fbfd;
+    }
+    footer.page-footer p { margin-bottom: 8px; }
+    footer.page-footer p:last-child { margin-bottom: 0; }
+
+    @media (max-width: 640px) {
+      .container { padding: 12px 10px 32px; }
+      header.page-header, main, footer.page-footer, nav.toc { padding: 18px 15px; }
+      h1 { font-size: 1.45rem; }
+      h2 { font-size: 1.2rem; }
+      dl.spec-list { grid-template-columns: 1fr; gap: 4px; }
+      dl.spec-list dt { margin-top: 6px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="page-header">
+      <span class="badge">2027년도 적용 제도·약관 실무 가이드</span>
+      <h1>2027 냉동탑차 보험료 완벽 가이드: 요율 구조·특수 특약·실전 시뮬레이션</h1>
+      <div class="meta-row">
+        <span>최종 확인·작성 기준일: <time datetime="2026-12-21" data-auto-date="latest">2026년 12월 21일</time></span>
+        <span>적용 대상: 2027년도 가입·갱신 예정 냉동·냉장탑차(자가용·영업용)</span>
+        <span>작성: 자동차·특장차 보험제도 리서치 편집부</span>
+      </div>
+      <section class="summary-box" aria-label="핵심 요약">
+        <strong>핵심 결론 요약 (Executive Summary)</strong>
+        <p>냉동탑차 보험료는 차량 톤급(1종~4종 화물)보다 번호판 용도(자가용 업무용 vs 영업용 유상운송), 기명피보험자 운전경력·할인할증등급, 그리고 냉동기·단열탑 부속품 가액 합산 여부에 따라 크게 달라집니다. 2027년 1월 적용 손해보험사 공시 기준 업무용·영업용 등급별 차등 폭이 유지·세분화되므로, 가입경력 인정등록과 특약 조합 및 자차 자기부담금 분기점을 사전에 설계해야 불필요한 할증과 보상 면책을 동시에 막을 수 있습니다.</p>
+      </section>
+    </header>
+
+    <nav class="toc" aria-label="문서 목차">
+      <h2>문서 목차</h2>
+      <ol>
+        <li><a href="#sec1">냉동탑차 보험료 산정 구조와 자가용·영업용 구분</a></li>
+        <li><a href="#sec2">연령·운전경력·할인할증등급 원리와 2027년 요율</a></li>
+        <li><a href="#sec3">냉동탑차 특화 담보와 주요 할인 특약 요건</a></li>
+        <li><a href="#sec4">실무에서 헷갈리는 5가지 예외 기준·분쟁 포인트</a></li>
+        <li><a href="#sec5">조건 변경 전·후 실전 시뮬레이션 3건</a></li>
+        <li><a href="#sec6">자주 묻는 질문 (FAQ 7선)</a></li>
+        <li><a href="#sec7">공식 조회 기관 및 법령·제도 출처</a></li>
+      </ol>
     </nav>
+
     <main>
-      <h1>Home page</h1>
+      <article>
+        <section id="sec1">
+          <h2>1. 냉동탑차 보험료 산정 구조와 자가용·영업용 구분 기준</h2>
+          <p class="direct-answer">냉동탑차 보험료는 자동차보험요율서상 최대적재량(1종~4종 화물) 기준과 번호판 용도(흰색 자가용·업무용 vs 노란색 영업용)가 기본 요율의 출발선을 결정하며, 자차 가입 시 차대 가격에 냉동기와 단열탑 가액을 합산해 산정합니다.</p>
+          <p>같은 1톤 포터2나 봉고3 기반 냉동탑차라도 자사의 제품 배송에 쓰는 자가용 화물차(업무용)와 운송 대가를 받고 타인의 짐을 싣는 영업용 화물차는 손해율 통계가 다르기 때문에 완전히 별도의 보험 종목과 요율표를 적용받습니다. 또한 개인용 승용차와 달리 적재정량 구간과 화물 운송 목적에 따라 긴급출동 특약 가입 가능 여부와 적재물배상책임보험 의무 여부가 갈립니다.</p>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>구분 항목</th>
+                  <th>자가용 화물(개인·법인 업무용)</th>
+                  <th>영업용 화물(개별·용달·일반화물)</th>
+                  <th>화물자동차 운수사업 공제조합</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>번호판 및 운행 성격</strong></td>
+                  <td>흰색 번호판 / 자사 물품·자가 화물 무상 운송</td>
+                  <td>노란색 번호판 / 운임 수령 유상운송(지입 포함)</td>
+                  <td>노란색 번호판 / 영업용 운송사업자 대상 공제</td>
+                </tr>
+                <tr>
+                  <td><strong>적용 요율서 차종</strong></td>
+                  <td>4종(1톤 이하), 3종(1~2.5톤), 2종(2.5~5톤), 1종(5톤 초과 및 중대형 냉동·냉장차)</td>
+                  <td>영업용 1~4종 화물자동차 요율 적용</td>
+                  <td>개별·용달·일반화물 공제 자체 분담금 요율</td>
+                </tr>
+                <tr>
+                  <td><strong>주요 할인 특약 활용도</strong></td>
+                  <td>개인소유 4종 화물은 마일리지·UBI·첨단안전장치 적용 가능(법인은 일부 제한)</td>
+                  <td>운행량 특성상 마일리지·생활습관 특약 대다수 미적용</td>
+                  <td>무사고 기간별 공제 분담금 할인(할인율 구조 상이)</td>
+                </tr>
+                <tr>
+                  <td><strong>유상운송 사고 시 처리</strong></td>
+                  <td>유상운송 면책 적용(대인Ⅰ 외 대인Ⅱ·대물·자차 면책 위험)</td>
+                  <td>유상운송 중 교통사고 정상 보상</td>
+                  <td>유상운송 중 교통사고 정상 보상</td>
+                </tr>
+                <tr>
+                  <td><strong>적재물배상책임보험</strong></td>
+                  <td>자가 물품 운송으로 법정 의무 비대상</td>
+                  <td>최대적재량 5톤 이상 또는 총중량 10톤 이상 의무(사고당 2,000만 원 이상)</td>
+                  <td>의무 대상 차량 공제 조합 내 별도 적재물 공제 가입 가능</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="callout">
+            <strong>유상운송 면책 분쟁 주의:</strong> 흰색 번호판 업무용 자동차보험에 가입된 냉동탑차로 건당 배송비를 받거나 플랫폼·주선사 물량을 반복적으로 유상 운송하다 사고가 발생하면, 업무용 자동차보험 보통약관상 <em>유상운송 중 사고 면책</em> 조항이 적용되어 피해자 대인배상Ⅰ(책임보험)을 제외한 모든 보상이 거절될 수 있습니다. 유상 운송이 예정되어 있다면 반드시 영업용 허가 및 영업용 보험·공제로 가입해야 합니다.
+          </div>
+        </section>
+
+        <section id="sec2">
+          <h2>2. 연령·운전경력·할인할증등급 원리와 2027년 적용 요율</h2>
+          <p class="direct-answer">자동차보험료는 사고 이력에 따른 1~29등급 우량할인·불량할증등급과 과거 운전 기간에 따른 보험가입경력요율이 곱해져 결정되며, 2027년 1월 1일부터는 손해보험사별로 개정 공시된 등급별 적용률이 순차 반영됩니다.</p>
+          <p>최초로 본인 명의 자동차보험에 가입하는 운전자는 사고 경력 평가에서 기본등급인 11Z등급을 부여받지만, 보험가입경력이 1년 미만이면 경력요율 할증이 별도로 붙습니다. 반대로 1년 이상 무사고로 보험을 유지하면 매년 할인 등급(12Z~29Z, 장기무사고 보호등급 29P)으로 이동해 기본 보험료 적용률이 크게 낮아집니다.</p>
+
+          <dl class="spec-list">
+            <dt>우량할인·불량할증등급</dt>
+            <dd>총 29등급 체계(1Z~29Z, 29P)로 최초 가입 시 11Z에서 출발하며, 사고 시 사고점수(인적·물적 합산)에 따라 등급이 하락(요율 인상)하고 직전 1년 무사고 시 1등급 상승(요율 인하)합니다. 단, 1건이라도 사고가 발생하면 이후 3년간 무사고 추가 할인이 유예됩니다.</dd>
+            <dt>보험가입경력요율</dt>
+            <dd>금융위원회·보험개발원 참조순보험요율서(개인용 중·대형 기준)에 따르면 최초 1년 미만은 138.1%, 1년 이상~2년 미만은 115.3%, 2년 이상~3년 미만은 110.3%, 3년 이상은 100.0%가 적용되어 경력 유무만으로 약 27.6%(할증 대비 할인 기준 약 38%p 차이) 격차가 발생합니다.</dd>
+            <dt>가입경력 인정제도</dt>
+            <dd>부모님 등 타인 명의 차량의 운전자 범위 내 종피보험자로 등록된 경력(계약당 최대 2명), 군 운전병 복무 기간, 관공서·법인 운전직 근무 경력, 장기렌터카(일·시간 단위 제외) 운행 기간을 합산해 최대 3년까지 최초 가입 시 경력으로 인정받을 수 있습니다. 종피보험자 전원 무사고 시 무사고 경력까지 최대 3년 추가 인정됩니다.</dd>
+            <dt>경력단절 재가입 기준</dt>
+            <dd>본인 명의 계약 만료 후 3년 이상 미가입한 장기 무사고 우량군(15~29등급)은 이전 등급에서 3등급만 할증(최저 11등급 한도)하여 과거 무사고 혜택을 보존받으며, 고위험군(1~8등급)은 11등급이 아닌 8등급으로 조정됩니다.</dd>
+            <dt>2026년 하반기~2027년 최신 제도</dt>
+            <dd>2026년 9월 10일 시행된 경상환자(상해 12~14급) 8주 초과 장기치료 심사 기준과 2026년 11월 금융감독원의 청년층(만 19~34세) 경력인정·할인특약 안내 강화 절차가 2027년도 가입·갱신 계약에 전면 적용됩니다.</dd>
+          </dl>
+
+          <h3>2027년 1월 적용 주요 손해보험사 할인·할증등급별 적용률 예시</h3>
+          <p class="direct-answer">2027년 1월 1일 책임개시 계약 기준 주요 손해보험사(KB손해보험 공시 예시)에서는 개인소유 업무용 4종 화물(1톤 이하)과 법인소유 업무용, 영업용 개인화물의 등급별 적용률을 아래와 같이 차등 운영합니다.</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>할인·할증 등급</th>
+                  <th>개인용 승용 예시</th>
+                  <th>업무용 개인소유 소형(4종 화물 포함)</th>
+                  <th>업무용 법인소유 및 기타</th>
+                  <th>영업용 개인화물·택시</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>1Z (최고 할증)</strong></td>
+                  <td>180.50%</td>
+                  <td>193.50%</td>
+                  <td>183.50%</td>
+                  <td>200.00%</td>
+                </tr>
+                <tr>
+                  <td><strong>4Z (사고 할증 구간)</strong></td>
+                  <td>119.00%</td>
+                  <td>128.50%</td>
+                  <td>124.00%</td>
+                  <td>133.00%</td>
+                </tr>
+                <tr>
+                  <td><strong>8Z (경력단절 고위험 한도)</strong></td>
+                  <td>89.00%</td>
+                  <td>93.50%</td>
+                  <td>97.50%</td>
+                  <td>96.00%</td>
+                </tr>
+                <tr>
+                  <td><strong>11Z (최초 가입 기본등급)</strong></td>
+                  <td>73.00%</td>
+                  <td>80.50%</td>
+                  <td>82.00%</td>
+                  <td>84.00%</td>
+                </tr>
+                <tr>
+                  <td><strong>12Z (무사고 1년 경과)</strong></td>
+                  <td>70.50%</td>
+                  <td>71.50%</td>
+                  <td>76.00%</td>
+                  <td>73.50%</td>
+                </tr>
+                <tr>
+                  <td><strong>14Z (무사고 3년 경과)</strong></td>
+                  <td>63.00%</td>
+                  <td>62.50%</td>
+                  <td>63.50%</td>
+                  <td>55.00%</td>
+                </tr>
+                <tr>
+                  <td><strong>29Z · 29P (최고 우량등급)</strong></td>
+                  <td>약 30%대 (최저 한도)</td>
+                  <td>보험사별 최저 한도 차등</td>
+                  <td>보험사별 최저 한도 차등</td>
+                  <td>보험사별 최저 한도 차등</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p><small>※ 위 등급별 적용률(%)은 2027년 1월 1일 책임개시 기준 KB손해보험 공시 자료를 참고한 예시이며, 15Z~29P 구간의 세부 수치는 손해보험협회 및 각 보험사 가격공시실 기준에 따라 회사별로 상이합니다.</small></p>
+        </section>
+
+        <section id="sec3">
+          <h2>3. 냉동탑차 특화 담보와 주요 할인 특약별 적용 요건</h2>
+          <p class="direct-answer">냉동탑차 보험 설계 시에는 냉동기 부속품 가액 합산과 긴급출동 특약 제한 여부, 적재물보험의 냉동·냉장장치 담보 특약을 먼저 점검한 뒤 개인업무용 4종 화물에 허용되는 마일리지·UBI·첨단안전장치 할인 특약을 조합해야 합니다.</p>
+          <p>승용차 중심의 일반 안내만 보고 가입하면 냉동탑차 특유의 특장 장비 가액이 누락되거나 견인 출동이 거절되는 사각지대가 생깁니다. 아래 두 표를 통해 특화 담보 체크사항과 할인 특약 적용 범위를 함께 확인하세요.</p>
+
+          <h3>3-1. 냉동탑차 특화 담보 및 가입 시 필수 점검 항목</h3>
+          <p class="direct-answer">냉동탑차는 일반 카고 트럭과 달리 단열 적재함과 냉동 컴프레서 등 고가 특장 부품이 결합되어 있으므로 자기차량손해 가액 산정, 긴급출동 특약 제한, 적재 화물 온도 이탈 보상을 별도로 분리 확인해야 합니다.</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>점검 항목</th>
+                  <th>적용 구조 및 약관 기준</th>
+                  <th>실무 누락 시 위험</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>냉동기·단열탑 부속품 가액 합산</strong></td>
+                  <td>보험개발원 차량기준가액표의 기본 차대 외에 냉동기(싱글·듀얼 컴프)·단열패널·파워게이트 가액을 부속기계장치 또는 추가부품으로 고지·합산</td>
+                  <td>전손 또는 후방·상단 추돌 시 특장 장치 수리·교체비 보상 한도 부족 발생</td>
+                </tr>
+                <tr>
+                  <td><strong>긴급출동서비스 특약 제한</strong></td>
+                  <td>주요 손보사 약관상 적재정량 1.4톤 이하 3·4종 화물이라도 냉동·냉장·보냉차 및 구조변경 특장차는 일반 긴급출동(견인·구난) 가입 제한 가능</td>
+                  <td>운행 중 고장 시 일반 승용형 긴급견인 서비스 거절(영업용·중대형 전용 견인 필요)</td>
+                </tr>
+                <tr>
+                  <td><strong>적재물배상책임보험 및 냉동·냉장장치 특약</strong></td>
+                  <td>자동차보험 대물배상은 적재 화물을 보상하지 않으므로 별도 적재물보험 필요. 기본 약관은 냉동기 고장·전원 차단으로 인한 온도 변질 손해를 제외하므로 <em>냉동·냉장장치 담보 특별약관</em> 추가 필수</td>
+                  <td>냉동기 고장으로 축산·수산·냉동식품 전량 폐기 시 운송인 전액 자비 배상</td>
+                </tr>
+                <tr>
+                  <td><strong>자동차상해 vs 자기신체사고</strong></td>
+                  <td>자손은 상해급수별 한도 내 실비 보상, 자동차상해(자상)는 과실비율 무관 치료비·위자료·휴업손해를 가입 한도 내 보상</td>
+                  <td>장거리·새벽 배송 비중이 높은 냉동탑차 단독 사고 시 차주 생계·치료비 공백</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>3-2. 냉동탑차 주요 할인 특약별 적용 요건 및 통상 할인율 범위</h3>
+          <p class="direct-answer">개인 소유의 1톤 이하(4종 화물) 냉동탑차는 마일리지, TMAP·커넥티드 안전운전(UBI), 첨단안전장치, 블랙박스 특약을 중복 조합할 수 있으나, 화물용 마일리지 할인율은 승용차보다 낮게 책정됩니다.</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>할인 특약명</th>
+                  <th>적용 요건 (개인업무용 4종 화물 중심)</th>
+                  <th>통상 할인율 범위 (공시 예시)</th>
+                  <th>주의 및 중복 제한 사항</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>마일리지(주행거리) 특약</strong></td>
+                  <td>1년 계약(중도 가입 잔여 3개월 이상), 최초·만기 계기판 사진 등록(개인소유 업무용 4종 화물 등 적용)</td>
+                  <td>연 1~3천km 이하 16%, 4~5천km 이하 12%, 6천~1만km 이하 8%, 1.1~1.5만km 이하 3% 수준(삼성화재 개인업무용 예시)</td>
+                  <td>승용차(최대 40%대) 대비 할인율 낮으며, 영업용 화물차는 대다수 가입 불가</td>
+                </tr>
+                <tr>
+                  <td><strong>UBI 안전운전 특약 (티맵·네이버지도·커넥티드)</strong></td>
+                  <td>기명 1인 또는 부부 한정, 최근 6개월 내 500km 이상 주행 및 기준 안전점수(70~81점 이상, 회사별 상이) 충족</td>
+                  <td>약 0.3% ~ 27.0% 범위(연령·점수·운전자범위별 차등)</td>
+                  <td>기명피보험자 본인 점수만 인정되며, 타 UBI 안전운전 특약 간 중복 적용 불가</td>
+                </tr>
+                <tr>
+                  <td><strong>첨단안전장치 할인 특약</strong></td>
+                  <td>전방충돌방지장치(AEB), 차선이탈방지장치(LDWS), 후측방경고 등 순정 안전장치 장착 확인</td>
+                  <td>단일·복수 장치 장착 시 약 0.1% ~ 13.4%(일부 조건 최대 20%대)</td>
+                  <td>출고 사양 증빙 또는 장착 사진 등록 필요(사후 사제 장착은 미인정 다수)</td>
+                </tr>
+                <tr>
+                  <td><strong>블랙박스 장착 특약</strong></td>
+                  <td>차량 내 영상기록장치(블랙박스) 고정 장착 및 사진 증빙</td>
+                  <td>약 2.0% ~ 6.5% 수준</td>
+                  <td>차령 경과 또는 영업용 여부에 따라 할인율 축소 또는 미적용</td>
+                </tr>
+                <tr>
+                  <td><strong>자녀 할인 특약</strong></td>
+                  <td>태아 또는 만 6~12세 이하 자녀(회사별 상이) 존재, 기명 1인·부부 한정 위주</td>
+                  <td>약 2% ~ 17% 수준(다자녀 우대 포함)</td>
+                  <td>개인업무용 4종 화물 적용 여부는 보험사 사업방법서별 확인 필요</td>
+                </tr>
+                <tr>
+                  <td><strong>다이렉트(인터넷) 가입</strong></td>
+                  <td>설계사 수수료 없이 온라인·모바일 직접 청약(개인업무용·일부 법인)</td>
+                  <td>오프라인 대비 평균 약 15% ~ 18% 저렴</td>
+                  <td>부속품 가액 입력 및 적재 화물 선택 시 특장 사양 누락 주의</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="sec4">
+          <h2>4. 실무에서 헷갈리는 5가지 예외 기준과 분쟁 포인트</h2>
+          <p class="direct-answer">냉동탑차 보험 실무에서는 공동명의 지분율 오해, 자차 자기부담금 20%와 물적할증 200만 원의 손익분기점, 중도 특약 변경 효력 시점(24시 개시), 상대 수입차 사고 시 간접손해, 그리고 적재 품목·차량모델등급 확인 여부가 가장 빈번한 분쟁 지점입니다.</p>
+
+          <h3>4-1. 공동명의(99:1 지분)와 가입경력 인정 기준의 차이</h3>
+          <p class="direct-answer">공동명의 차량의 보험료는 등록원부상 지분율(99:1 등)이 아니라 보험계약상 누구를 기명피보험자로 지정하느냐에 따라 결정되며, 공동명의자라도 기명피보험자가 아니면 종피보험자 경력인정 등록을 해야 경력이 쌓입니다.</p>
+          <p>경력이 없는 사회초년생이 보험료를 아끼려고 부모님과 99:1 또는 50:50 공동명의로 냉동탑차를 출고하면서 본인 명의로 보험에 가입하면, 지분이 1%든 99%든 할증된 초보 요율이 그대로 적용됩니다. 당장 보험료를 낮추려면 부모님을 기명피보험자로 지정하고 본인이 운전 범위에 들어가야 하며, 이후 본인 단독 가입 시 할인을 받으려면 반드시 부모님 계약에 본인을 가입경력인정자(최대 2명 중 1명, 최대 3년 인정)로 등록해 두어야 합니다.</p>
+
+          <h3>4-2. 자차 자기부담금(20%, 최소 20만~최대 50만 원)과 물적사고 할증 손익분기점</h3>
+          <p class="direct-answer">물적사고 할증기준금액 200만 원·자기부담률 20% 계약에서 자차 자기부담금은 수리비의 20%를 적용하되 20만 원 미만이면 최소 20만 원을, 250만 원 초과로 50만 원을 넘으면 최대 50만 원만 본인이 부담합니다.</p>
+          <p>실무에서 가장 많이 놓치는 함정은 물적사고 할증기준금액 200만 원 이하의 소액 사고입니다. 대물 배상과 자차 손해 지급 보험금을 합산해 200만 원 이하라면 기본 할인·할증 등급이 당장 떨어지지는 않지만(사고점수 0.5점), 사고 이력 자체가 등록되어 향후 3년간 무사고 등급 할인(매년 1등급 상승)이 정지되고 건수 할증(3년간 무사고 할증률 차이)이 작동합니다. 따라서 수리비가 20만 원 이하라면 전액 본인 부담이라 보험 처리 실익이 없으며, 통상 수리비 60만~100만 원 미만 단독 사고는 향후 3년간 오르는 총 보험료와 자기부담금을 비교해 자비 수리 여부를 결정하는 것이 유리합니다.</p>
+
+          <h3>4-3. 운전자 범위·연령 특약 중도 변경 시 효력 발생 시점</h3>
+          <p class="direct-answer">보험기간 중 운전자 범위나 연령 한정을 확대 변경하거나 일반 단기운전자 확대 특약에 가입할 경우, 효력은 보험료를 납입한 날의 24시(다음 날 00시)부터 개시됩니다.</p>
+          <p>예를 들어 배송 물량 급증으로 오늘 오전 10시에 직원을 추가해 운전할 수 있도록 '누구나 운전'이나 단기 특약 차액을 결제했더라도, 오늘 오후 2시에 발생한 사고는 변경 전 계약 조건(기존 한정 범위)으로 판단되어 대물·자차 등이 면책됩니다. 신차·중고차 최초 가입 및 의무보험 개시 등 예외적인 경우를 제외한 중도 배서는 반드시 하루 전날 자정 이전에 완료해야 하며, 당일 즉시 운전이 불가피한 경우에는 실시간 효력 개시를 지원하는 별도 특약이나 운전자 본인의 원데이자동차보험 가능 차종(4종 화물 포함 여부)을 약관으로 확인해야 합니다.</p>
+
+          <h3>4-4. 상대 수입차 수리 시 대차료·휴차료 및 할증 분기점</h3>
+          <p class="direct-answer">고가 수입차와 사고가 나면 부품비와 공임뿐 아니라 수리 기간 동급 대차료(사업용 피해 차량은 휴차료)와 신차 출고 5년 이내 시세하락손해까지 모두 대물배상 한도에서 지급되며, 1 사고 지급액이 200만 원을 넘으면 즉시 물적사고 할증(1등급 하락 및 3년 할인 유예) 분기점을 넘게 됩니다.</p>
+          <p>냉동탑차는 차체가 높고 적재함 모서리가 뾰족해 가벼운 후진 접촉만으로도 상대 수입차의 라이다·레이더 센서, 매트릭스 헤드램프, 알루미늄 패널을 손상시켜 수리비만 수백만 원에서 수천만 원이 청구되기 쉽습니다. 대물배상 가입 금액은 1대당이 아니라 1사고당 합산 한도이므로, 다중 추돌이나 고가 수입차·전기차 전손 사고 시 한도 초과액 전액을 차주가 개인 재산으로 배상하지 않으려면 대물 한도를 5억~10억 원으로 넉넉히 설정해야 합니다.</p>
+
+          <h3>4-5. 적재 화물 종류 고지와 차량모델등급 적용 여부</h3>
+          <p class="direct-answer">법인·업무용 화물차 가입 시에는 주 적재 화물 품목(농수축산물, 공산품, 식료품 등) 선택에 따라 사고 위험도 계수가 달라질 수 있으며, 차량모델등급(1~26등급)은 자가용 승용차 자차 담보를 중심으로 적용되므로 화물 특장차의 구체적 차종 등급과 기준가액은 보험개발원 공시 조회로 최종 확인해야 합니다.</p>
+          <p>특히 냉동탑차는 동일한 포터2·봉고3 1톤 기반이라도 냉동 장치 제조사, 탑 용적(표준·하이탑·저상), 파워게이트 장착 여부에 따라 보험개발원 차량기준가액표 등록 코드가 세분화되거나 별도 부속품 입력이 요구됩니다. <span class="verify-tag">[직접 확인 필요: 보험개발원 차량기준가액 및 차량모델등급 조회]</span></p>
+        </section>
+
+        <section id="sec5">
+          <h2>5. 조건 변경 전·후 냉동탑차 보험료 실전 시뮬레이션 3건</h2>
+          <p class="direct-answer">아래 3건의 시뮬레이션은 확정 실견적 미제공 상태에서 임의 금액 추측을 배제하기 위해, 금융위원회·보험개발원 참조순보험요율서와 주요 손해보험사 공시 할인율(%)을 기준으로 '기준 보험료 100%' 지수 모델 및 법정·약관 손익분기점 금액을 비교한 실전 모델입니다.</p>
+          <p>실제 원 단위 최종 산출액은 차주의 생년월일, 차량 연식, 특장 부속 가액, 보험회사별 사업비율에 따라 달라지므로 아래 구조적 증감률을 참고한 뒤 <span class="verify-tag">[직접 확인 필요: 보험다모아 및 손해보험사 다이렉트 1톤 냉동탑차 실견적 산출]</span>을 통해 최종 금액을 대조하시기 바랍니다.</p>
+
+          <div class="sim-card">
+            <h3>시뮬레이션 1. 첫차 기준 가입경력 인정제도 등록 전·후 요율 비교</h3>
+            <p class="direct-answer">최초 자동차보험 가입자가 부모님 차량 종피보험자 무사고 경력 3년을 인정받으면, 보험가입경력요율이 138.1%에서 100.0%로 내려가고 무사고 등급 개선 효과가 더해져 동일 조건 대비 약 27%~40%대 수준의 요율 절감 구조가 형성됩니다.</p>
+            <dl class="spec-list">
+              <dt>전제 조건</dt>
+              <dd>만 26세 이상 한정(만 26세 본인 1인 한정), 1톤 냉동탑차(개인소유 업무용 4종 화물), 대인Ⅰ·Ⅱ 무한, 대물 5억 원, 자차 포함(자기부담금 20%, 물적할증 200만 원)</dd>
+              <dt>비교 변수</dt>
+              <dd>부모님 명의 자동차보험 내 종피보험자(전체 피보험자 3년 무사고) 등록·인정 여부</dd>
+            </dl>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>비교 항목</th>
+                    <th>변경 전 (경력 미인정 · 생애 첫 가입)</th>
+                    <th>변경 후 (부모님 보험 3년 무사고 경력 인정)</th>
+                    <th>차이 및 실무 결과</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>보험가입경력요율 (참고 기준)</strong></td>
+                    <td>1년 미만 구간 (참조요율 138.1%)</td>
+                    <td>3년 이상 구간 (참조요율 100.0%)</td>
+                    <td>경력 할증 38.1%p 전액 해소 (약 27.6% 인하)</td>
+                  </tr>
+                  <tr>
+                    <td><strong>할인·할증 등급 (개인업무용 예시)</strong></td>
+                    <td>기본 11Z등급 (적용률 예시 80.50%)</td>
+                    <td>무사고 경력 합산 시 12Z~14Z 수준 개선 가능(적용률 예시 71.50%~62.50%)</td>
+                    <td>등급 개선에 따른 추가 9.0%~18.0%p 적용률 하락</td>
+                  </tr>
+                  <tr>
+                    <td><strong>상대 보험료 지수 (변경 전=100)</strong></td>
+                    <td>지수 100.0 (최초 가입 고부담 구간)</td>
+                    <td>지수 약 60.0 ~ 72.4 수준 (특약·등급 반영 폭 따라 상이)</td>
+                    <td>초기 보험료 부담 약 28~40% 내외 경감 기대</td>
+                  </tr>
+                  <tr>
+                    <td><strong>실제 원 단위 확인</strong></td>
+                    <td><span class="verify-tag">[직접 확인 필요: 최초가입 원 단위 실견적]</span></td>
+                    <td><span class="verify-tag">[직접 확인 필요: 경력인정 후 원 단위 실견적]</span></td>
+                    <td>가입 후 1년 경과 시에도 소급 환급 신청 가능</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="sim-card">
+            <h3>시뮬레이션 2. 대물배상 2억 원 vs 10억 원 비용 구조 및 다중 추돌 한도 비교</h3>
+            <p class="direct-answer">대물배상 한도를 2억 원에서 10억 원으로 5배 상향해도 보험개발원 참조요율 구조상 추가되는 보험료 비중은 전체 보험료의 극소 부분(통상 1~2% 내외 또는 수천 원~1만 원대 수준)에 그치는 반면, 고가 수입차·다중 추돌 시 차주 파산을 막는 방어 한도는 8억 원 늘어납니다.</p>
+            <dl class="spec-list">
+              <dt>전제 조건</dt>
+              <dd>만 35세 이상, 1~2.5톤 냉동탑차(도심·고속도로 물류센터 간선 및 상가 배송 주력), 대인Ⅱ 무한, 12Z등급 기준</dd>
+              <dt>비교 변수</dt>
+              <dd>대물배상 가입금액 1사고당 2억 원 설정 vs 10억 원 설정 (한도 외 모든 조건 동일)</dd>
+            </dl>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>비교 항목</th>
+                    <th>대물배상 2억 원 설정</th>
+                    <th>대물배상 10억 원 설정</th>
+                    <th>실무 리스크 및 비용 차이</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>1사고당 보상 한도</strong></td>
+                    <td>합산 최대 2억 원 (차량 대수별 아님)</td>
+                    <td>합산 최대 10억 원</td>
+                    <td>8억 원의 추가 배상 방어력 확보</td>
+                  </tr>
+                  <tr>
+                    <td><strong>보험료 추가 부담 구조</strong></td>
+                    <td>기준 대물 담보 보험료 (100%)</td>
+                    <td>기준 대비 한도 구간 할증 극소 반영 (총 보험료 대비 약 1~2% 내외 수준, 회사별 상이)</td>
+                    <td>보장 한도는 500% 확대되나 보험료 상승 체감 매우 작음</td>
+                  </tr>
+                  <tr>
+                    <td><strong>사례 A: 고가 수입차 1대 전손 (손해액 1.8억)</strong></td>
+                    <td>1.8억 원 전액 보험 처리</td>
+                    <td>1.8억 원 전액 보험 처리</td>
+                    <td>단독 경미·중형 사고에서는 차이 없음</td>
+                  </tr>
+                  <tr>
+                    <td><strong>사례 B: 고급 수입차·전기차 3중 추돌 (합계 4.5억)</strong></td>
+                    <td>2억 원만 보험 보상 → <strong>2.5억 원 차주 직접 배상</strong></td>
+                    <td>4.5억 원 전액 보험 처리 (자기부담 없음)</td>
+                    <td>한도 초과 시 차주 개인 자산 압류·민사 분쟁 차단</td>
+                  </tr>
+                  <tr>
+                    <td><strong>사례 C: 상가 건물·설비 충돌 (수리+영업손실 3.2억)</strong></td>
+                    <td>2억 원만 보험 보상 → <strong>1.2억 원 차주 직접 배상</strong></td>
+                    <td>3.2억 원 전액 보험 처리</td>
+                    <td>물류 도크·상가 전면 유리·배관 파손 사고에 필수적</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="sim-card">
+            <h3>시뮬레이션 3. 할인 특약 3종 조합 및 자차 자기부담금·물적할증(200만 원) 분기점 사례</h3>
+            <p class="direct-answer">개인소유 1톤 냉동탑차(4종 화물)에 마일리지·UBI 안전운전·첨단안전장치 특약 3종을 조합하면 복리 계산 기준 약 15~30%대 체감 할인이 가능하며, 사고 발생 시에는 수리비 200만 원을 기준으로 할증 등급 하락 여부가 갈립니다.</p>
+            <dl class="spec-list">
+              <dt>전제 조건</dt>
+              <dd>만 30세 이상 1인 한정, 1톤 냉동탑차(개인소유 업무용 4종 화물, 연 주행 8,000km, TMAP 82점, AEB·LDWS 순정 장착), 자차 자기부담금 20%(최저 20만~최고 50만 원), 물적사고 할증기준금액 200만 원</dd>
+              <dt>비교 변수</dt>
+              <dd>Part A: 할인 특약 3종 미적용 vs 적용 후 지수 / Part B: 자차 단독 수리비 구간별(50만·150만·250만·500만 원) 분기점</dd>
+            </dl>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Part A. 할인 특약 조합 비교</th>
+                    <th>특약 미적용 (기본 계약)</th>
+                    <th>특약 3종 적용 (개인업무용 4종 예시)</th>
+                    <th>적용 효과 요약</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>마일리지 특약 (연 8,000km 이하)</strong></td>
+                    <td>0%</td>
+                    <td>약 8% 사후 환급 (공시 구간 예시)</td>
+                    <td>계기판 사진 등록 필수(긴급출동 제외 보험료 기준)</td>
+                  </tr>
+                  <tr>
+                    <td><strong>UBI 안전운전 특약 (82점)</strong></td>
+                    <td>0%</td>
+                    <td>약 10~20%대 선할인 (회사·연령별 상이)</td>
+                    <td>최근 6개월 500km 이상 TMAP 등 주행기록 필요</td>
+                  </tr>
+                  <tr>
+                    <td><strong>첨단안전장치 특약 (AEB+LDWS)</strong></td>
+                    <td>0%</td>
+                    <td>약 3~13% 수준 선할인</td>
+                    <td>출고 장착 증빙으로 자동·사진 확인</td>
+                  </tr>
+                  <tr>
+                    <td><strong>체감 할인 결과 (긴급출동 제외분)</strong></td>
+                    <td>지수 100.0</td>
+                    <td>특약 복리 적용 시 약 70 ~ 82 수준</td>
+                    <td>동일 보장 조건에서 약 18~30% 내외 절감 구조</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Part B. 자차 단독 사고 수리비</th>
+                    <th>20% 산출액</th>
+                    <th>실제 자기부담금 (20만~50만 한도)</th>
+                    <th>보험사 지급 보험금</th>
+                    <th>물적할증(200만 원) 및 3년 할인 유예 분기점</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>50만 원 (범퍼·센서 경미 손상)</strong></td>
+                    <td>10만 원</td>
+                    <td><strong>20만 원</strong> (최저 한도 적용)</td>
+                    <td>30만 원</td>
+                    <td>지급액 200만 이하(0.5점) · 등급 유지되나 <strong>3년 할인 유예 → 자비 수리 유리</strong></td>
+                  </tr>
+                  <tr>
+                    <td><strong>150만 원 (탑 모서리·도어 파손)</strong></td>
+                    <td>30만 원</td>
+                    <td><strong>30만 원</strong> (20% 그대로)</td>
+                    <td>120만 원</td>
+                    <td>지급액 200만 이하(0.5점) · 보험 처리 실익 있으나 3년간 무사고 할인 정지 감안 필요</td>
+                  </tr>
+                  <tr>
+                    <td><strong>250만 원 (냉동기·판넬 중손상)</strong></td>
+                    <td>50만 원</td>
+                    <td><strong>50만 원</strong> (최대 한도 도달)</td>
+                    <td>200만 원</td>
+                    <td>지급 보험금 200만 원 경계(대물 합산 시 초과) · 200만 초과 시 <strong>1점(1등급 할증)</strong></td>
+                  </tr>
+                  <tr>
+                    <td><strong>500만 원 (전복·대파 수리)</strong></td>
+                    <td>100만 원</td>
+                    <td><strong>50만 원</strong> (최고 한도 상한)</td>
+                    <td>450만 원</td>
+                    <td>200만 초과(1점 할증 + 3년 할인 유예) · <strong>자기부담금 상한으로 자차 보험 실익 극대화</strong></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <section id="sec6">
+          <h2>6. 냉동탑차 보험료 관련 자주 묻는 질문(FAQ)</h2>
+          <p class="direct-answer">냉동탑차 보험 가입자와 예비 차주가 실무에서 가장 자주 검색하는 유상운송 면책, 냉동기 가액 합산, 적재물보험 의무 기준, 특약 할인 차이, 공동명의, 자차 손익분기점, 중도 변경 효력 시점에 대한 핵심 답변입니다.</p>
+
+          <div class="faq-item">
+            <h3>1톤 냉동탑차 자가용(흰색 번호판)으로 배달이나 지입 일을 하면 보험 보상이 되나요?</h3>
+            <p>보상되지 않는 경우가 많습니다. 흰색 번호판 자가용(업무용) 자동차보험은 요금이나 대가를 받고 타인의 화물을 반복적으로 운송하는 유상운송 중 사고를 보통약관에서 면책으로 규정하므로, 유상운송 시 대인배상Ⅰ(책임보험 한도)을 제외한 대인배상Ⅱ·대물배상·자기차량손해 보상이 거절될 수 있습니다.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3>냉동탑차 자차 보험 가입 시 냉동기랑 단열탑 가격도 따로 넣어야 하나요?</h3>
+            <p>네, 부속기계장치 또는 추가 장착 부속품 가액으로 별도 반영해야 합니다. 기본 차대(캡샤시) 가액만 기준으로 자기차량손해에 가입하면 사고로 냉동기나 단열 패널이 파손되었을 때 특장 장치 가액이 보험가액에서 빠져 수리비 보상이 부족해질 수 있으므로 출고 시 제작사 특장 사양 또는 세금계산서 기준으로 가액 합산 여부를 확인해야 합니다.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3>1톤 냉동탑차도 적재물배상책임보험을 꼭 가입해야 하나요?</h3>
+            <p>법정 의무 가입 대상은 아니지만 영업용이라면 선택 가입을 권장합니다. 화물자동차 운수사업법 제35조에 따른 적재물배상책임보험 의무 대상은 최대적재량 5톤 이상 또는 차량 총중량 10톤 이상인 영업용 화물차이며, 1톤 냉동탑차라도 냉동식품 등 고가 수탁 화물의 온도 이탈 손해에 대비하려면 적재물보험과 냉동·냉장장치 담보 특약을 별도로 준비해야 합니다.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3>냉동탑차는 일반 승용차처럼 마일리지나 안전운전 특약 할인을 똑같이 받나요?</h3>
+            <p>할인율 폭이 승용차보다 작거나 영업용에서는 가입이 제한됩니다. 개인 소유의 1톤 이하(4종 화물) 업무용 냉동탑차는 마일리지·티맵 안전운전·첨단안전장치 특약을 적용받을 수 있지만 주행거리 1만km 이하 구간 할인율이 승용차 대비 절반 이하인 경우가 많고, 노란 번호판 영업용 차량은 대다수 생활습관·마일리지 특약 대상에서 제외됩니다.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3>부모님과 공동명의(99대 1)로 냉동탑차를 등록하면 보험료가 무조건 싸지나요?</h3>
+            <p>지분율만으로는 보험료가 낮아지지 않으며 기명피보험자 지정 방식이 핵심입니다. 보험계약상 기명피보험자를 경력이 풍부하고 무사고 등급이 높은 부모님으로 지정하고 실제 운전자를 포함하는 한정 특약을 설정해야 당장 보험료가 내려가며, 향후 본인 명의 독립 시 할인을 받으려면 반드시 보험사에 종피보험자 가입경력 인정 등록을 별도로 마쳐야 합니다.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3>냉동탑차 자차 수리비가 100만 원 나왔는데 보험 처리하는 게 이득인가요?</h3>
+            <p>단독 사고이고 향후 3년 무사고 할인 유지 효과가 크다면 자비 수리가 유리할 수 있습니다. 물적사고 할증기준금액 200만 원·자기부담금 20% 기준으로 100만 원 수리 시 20만 원은 본인이 부담해 실제 수령 보험금은 80만 원이지만, 사고 건수 기록으로 인해 이후 3년간 무사고 할인 유예와 등급 정체가 발생해 총 3년 납입 보험료 상승분이 80만 원을 넘을 수 있기 때문입니다.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3>운전자 범위를 오늘 변경해서 결제하면 당장 오늘 오후부터 다른 사람이 운전해도 되나요?</h3>
+            <p>원칙적으로 불가능하며 보장 공백이 발생합니다. 운전자 범위·연령 한정 변경이나 일반 단기운전자 확대 특약은 보험료 결제 당일 24시(다음 날 00시)부터 효력이 시작되므로, 당일 즉시 교대 운전이 필요하다면 실시간 효력 발생이 약관에 명시된 실시간 임시운전자 특약이나 운전자 본인 명의 원데이자동차보험 가능 여부를 먼저 확인해야 합니다.</p>
+          </div>
+        </section>
+
+        <section id="sec7">
+          <h2>7. 공식 조회 기관 및 법령·제도 출처</h2>
+          <p class="direct-answer">본 문서의 제도 기준과 요율 구조는 대한민국 법령 및 금융감독 당국과 손해보험 유관 기관의 공식 자료를 바탕으로 정리되었으며, 개별 차량의 확정 보험료와 약관 조건은 아래 공적 기관 및 각 보험사의 공식 공시 시스템을 통해 직접 확인할 수 있습니다.</p>
+          <ul>
+            <li><strong>관계 법령:</strong> 「자동차손해배상 보장법」(의무보험 대인Ⅰ·대물 2천만 원 기준), 「화물자동차 운수사업법」 제35조 및 동법 시행령(적재물배상책임보험 의무가입 대상 및 한도), 「자동차관리법」 제3조 및 시행규칙 별표 1(화물자동차 규모·유형 분류), 「상법」 제135조 및 제656조(운송인 책임 및 보험 책임개시)</li>
+            <li><strong>금융감독 당국 제도 자료:</strong> 금융위원회·금융감독원 「자동차보험 경력인정기준 개선방안」(장기렌터카 경력 인정 및 3년 이상 경력단절 재가입 등급 기준), 금융감독원 「청년층 자동차보험 할인제도 안내 강화」 발표, 금융감독원 자동차보험 표준약관 및 금융소비자정보포털 파인(자동차보험 종합포털·할인할증 조회시스템)</li>
+            <li><strong>요율·가액·공시 기관:</strong> 보험개발원(자동차보험 참조순보험요율서, 차량기준가액표, 차량모델등급제도), 손해보험협회(자동차보험 공시실 및 보험다모아 비교공시), 각 손해보험사 자동차보험 가격공시실(2027년 1월 1일 책임개시 할인·할증등급별 적용률 및 특약 사업방법서)</li>
+          </ul>
+        </section>
+      </article>
     </main>
-  </body>
+
+    <footer class="page-footer">
+      <p><strong>안내 및 면책 고지:</strong> 본 페이지는 냉동탑차 자동차보험 및 적재물배상책임보험의 제도적 구조와 실무 분기점을 이해하기 위해 작성된 일반 정보성 안내 문서입니다. 특정 보험사의 상품 가입을 권유하거나 개별 계약의 법적 자문·보험계약을 대리하지 않습니다.</p>
+      <p>실제 보험료 산출액, 특약 할인율, 부속기계장치 인정 범위, 긴급출동 가능 여부는 가입자의 연령·사고 이력·적재 품목·보험회사별 사업방법서 및 가입 시점의 개정 약관에 따라 달라지므로, 계약 체결 전 반드시 해당 보험회사 공식 약관과 상품설명서를 직접 확인하시기 바랍니다.</p>
+      <p>문서 기준일: <time datetime="2026-12-21" data-auto-date="latest">2026년 12월 21일</time> (2027년도 적용 제도·공시 기준 반영)</p>
+    </footer>
+  </div>
+</body>
 </html>
